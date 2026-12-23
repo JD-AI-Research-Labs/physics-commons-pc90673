@@ -1,0 +1,4 @@
+Trial pairs: 613918
+Longest word: 23
+Squared norm per site: 402551798369217/2500000000000000
+Verified strict upper bound 1/6

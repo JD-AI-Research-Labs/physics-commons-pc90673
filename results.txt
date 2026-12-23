@@ -1,0 +1,4 @@
+L 8 configurations 256 right hops 512 resonant 128 resonant with cuts 0
+L 12 configurations 4096 right hops 12288 resonant 3072 resonant with cuts 504
+L 16 configurations 65536 right hops 262144 resonant 65536 resonant with cuts 16288
+Dimer shift and log-cosh tests passed

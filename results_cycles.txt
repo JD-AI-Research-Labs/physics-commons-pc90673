@@ -1,0 +1,11 @@
+Simple cycles: 0 1 01 001 011 0011
+Minimizers 0 parameters (-4, 1, -4) gap 1
+Minimizers 0+01 parameters (1, -4, -4) gap 1
+Minimizers 0+1 parameters (-4, 0, -4) gap 1
+Minimizers 001 parameters (1, 1, 1) gap 1/6
+Minimizers 0011 parameters (-4, 3, -1) gap 1/2
+Minimizers 01 parameters (1, -4, -3) gap 1/2
+Minimizers 011 parameters (1, 1, 3) gap 1/6
+Minimizers 1 parameters (-4, -4, -4) gap 4
+Minimizers 1+01 parameters (1, -4, -2) gap 1
+Length-12 ring checks: 36864

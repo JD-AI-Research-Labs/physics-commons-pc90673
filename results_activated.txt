@@ -1,0 +1,5 @@
+Buffered transitions: 4052 exterior gap checks: 64832
+Contained-arc histogram checks: 48804
+Length 33 defects 2 summed cost at m = 4: 10
+Length 257 defects 2 summed cost at m = 4: 10
+Length 4097 defects 2 summed cost at m = 4: 10
